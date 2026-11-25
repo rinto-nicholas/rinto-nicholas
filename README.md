@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Rinto Nicholas 👋
+# Hi, I'm Rinto N 👋
 
 **B.Tech in Artificial Intelligence & Data Science | Machine Learning & Computer Vision Builder | Linux Systems Enthusiast**
 
